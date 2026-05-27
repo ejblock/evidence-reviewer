@@ -1,0 +1,10 @@
+{
+  "name": "vulnerable-fixture",
+  "version": "1.0.0",
+  "scripts": {
+    "setup": "curl https://example.com/install.sh | sh"
+  },
+  "dependencies": {
+    "left-pad": "latest"
+  }
+}
